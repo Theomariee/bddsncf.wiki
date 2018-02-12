@@ -16,3 +16,4 @@ TO DO on the 02/12/2018 : Get our first data with the API. Debate about which da
 
 TO DO on the 02/**/2018 : Set the DB model we need and determine the data to use from SNCF dataset.
 
+***
