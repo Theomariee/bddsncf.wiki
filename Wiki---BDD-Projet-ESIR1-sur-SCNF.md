@@ -11,3 +11,5 @@ Notes prises sur un google drive. Trello créé pour trier les tâches à faire.
 
 ***
 A FAIRE LE 15/02/2018 : Récupérer nos premières données de l'API. Voir quel schéma de BDD faire et quelle BDD utiliser.
+
+-----------------------------------------------------------------------------------------------------------------------
