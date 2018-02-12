@@ -14,5 +14,5 @@ TO DO on the 02/12/2018 : Get our first data with the API. Debate about which da
 
 02/12/2018 : First script.sh version. Outputs a .json file that contains the result returned by the API where asked about an elementary request (found in the documentation). Filled the trello. Set Git up and comitted first files. We chose to use relational databases for the project in order to use joints. Argued about which main language to use for our future scripts.
 
-TO DO on the 02/**/2018 : 
+TO DO on the 02/**/2018 : Set the DB model we need and determine the data to use from SNCF dataset.
 
