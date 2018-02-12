@@ -1,15 +1,18 @@
-# Projet BDD ESIR1 sur l'API SCNF
+# ESIR1 Project on SNCF's API
+The goal is to analyse data coming from the API by creating a database filled by an algorithm
 
-Le but est d'analyser les données de l'API SCNF en créant une BDD sur une machine virtuelle
 
-## Rapport à chaque séance
+## Session summary
 
-08/02/2018 : Découverte du projet. Création de la machine virtuelle sur le réseau ISTIC avec le compte de Corentin.
-Recherches sur l'API et tests de communication avec la machine. 
+08/02/2018 : 
+Discovered project. VM creation on the ISTIC network. Research on the API and communications test with the VM.
+Took notes on a Google Drive. Created a Trello to manage tasks to do.
 
-Notes prises sur un google drive. Trello créé pour trier les tâches à faire.
+TO DO on the 02/12/2018 : Get our first data with the API. Debate about which database to use and why.
 
 ***
-A FAIRE LE 15/02/2018 : Récupérer nos premières données de l'API. Voir quel schéma de BDD faire et quelle BDD utiliser.
 
------------------------------------------------------------------------------------------------------------------------
+02/12/2018 : First script.sh version. Outputs a .json file that contains the result returned by the API where asked about an elementary request (found in the documentation). Filled the trello. Set Git up and comitted first files. We chose to use relational databases for the project in order to use joints. Argued about which main language to use for our future scripts.
+
+TO DO on the 02/**/2018 : 
+
