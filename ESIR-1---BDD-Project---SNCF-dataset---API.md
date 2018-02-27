@@ -27,4 +27,5 @@ TO DO on the 02/**/2018 : create the script to query the DB every X second(s) an
 
 02/27/2018 : created PostGreSQL DB on the VM. Injecting JSON formated data will be done thanks to the compatibility given by PostGreSQL. Chose to work on delays. We can ask the API about data from 21 days ago (max). Strategy is to ask about the 21 last days on the whole SNCF network (3000+ train stations). 
 
-TO DO on the 03/**/2018 : based on the file that contains all the train stations in France, extract all the UIC (ids) into one single array/file. Use this array to make a script containing 2 nested for loops that asks the API about the departures and arrivals and generates one json file per day. How can we input a json file into a PostGreSQL DB ?
+TO DO on the 03/**/2018 : based on the file that contains all the train stations in France, extract all the UIC (ids) into one single array/file. Use this array to make a script containing 2 nested for loops that asks the API about the departures and arrivals and generates one JSON file per day. How can we input a json file into a PostGreSQL DB ?
+Analysis of the structure of the JSON file in order to make a parsing algorithm.
