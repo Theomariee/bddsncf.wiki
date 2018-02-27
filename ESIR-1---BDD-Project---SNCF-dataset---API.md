@@ -18,7 +18,11 @@ TO DO on the 02/19/2018 : Set the DB model we need and determine the data to use
 
 ***
 
-02/19/2018 :  created a JSON file with every SNCF station in France for travellers.
+02/19/2018 :  created a JSON file with every SNCF station in France for travelers.
 Understanding the API and how to query it.
 
-TO DO on the 02/**/2018 : create the script to query the DB every second and put the results in a JSON file
+TO DO on the 02/**/2018 : create the script to query the DB every X second(s) and put the results in a JSON file
+
+***
+
+02/27/2018 : created PostGreSQL DB on the VM. Injecting JSON formated data will be done thanks to the compatibility given by PostGreSQL.
