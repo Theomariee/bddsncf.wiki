@@ -32,4 +32,9 @@ Analysis of the structure of the JSON file in order to make a parsing algorithm.
 
 ***
 
-03/27/2018 : 
+03/27/2018 : Achieved our first connection to the PostGreSQL through Python-psycobg2. 
+
+TO DO on the ....... : Set the SNCF DB schema according to the json file that gathers all the train stations. Manually insert one train station to test communication with the Python script which by then calls the API.
+
+***
+
